@@ -8,6 +8,10 @@
 [![Total Download](https://img.shields.io/npm/dt/storybook-addon-jsx.svg)](https://www.npmjs.com/package/storybook-addon-jsx)
 [![Current Version](https://img.shields.io/npm/v/storybook-addon-jsx.svg)](https://www.npmjs.com/package/storybook-addon-jsx)
 
+> [!NOTE]
+> This package has been deprecated. Its features are now natively supported in Storybook. See the [Code Panel documentation](https://storybook.js.org/docs/writing-docs/code-panel) for more information and migration instructions.
+
+
 This Storybook addon shows you the JSX of the story.
 This preview works for Vue components as well.
 The outputted JSX will reflect any changes made to the storybok by knobs or controls.
